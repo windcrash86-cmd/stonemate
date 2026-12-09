@@ -4,7 +4,7 @@
 
 **Hand the repetition to StoneMate and keep your attention on the game.**
 
-Boss summon · Auto revive · Auto fishing · Equipment management
+Boss summon · Auto revive · Auto fishing · Equipment management<br>
 A Windows desktop companion for mobile games running on LDPlayer or BlueStacks.
 
 [**Official website**](https://stone-mate.cloud/) · [**Download**](https://stone-mate.cloud/) · [**Release notes**](https://stone-mate.cloud/)
